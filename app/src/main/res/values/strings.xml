@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">macro</string>
+    <string name="accessibility_service_description">단어장 퀴즈 자동 풀기 매크로 접근성 서비스입니다.</string>
+</resources>
